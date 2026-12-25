@@ -22,5 +22,5 @@ Seven songs of naming-only intercession. Courageous congregants under pressure, 
 
 # Instrumental:
 1. GitHub: https://github.com/Album151_Instrumentals_Shatter_the_Shroud/releases/tag/151.0.0
-2. Archive: Upload in progress — link will be added here.
+2. Archive: album-151-instrumentals-shatter-the-shroud-cover.jpg
 3. Zenodo: https://doi.org/10.5281/zenodo.25628261
